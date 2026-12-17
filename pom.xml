@@ -1237,6 +1237,13 @@
                   <annotation>@io.netty.channel.ChannelHandlerMask.Skip</annotation>
                   <justification>No change in compatibility</justification>
                 </item>
+                <item>
+                  <ignore>true</ignore>
+                  <code>java.method.finalMethodAddedToNonFinalClass</code>
+                  <regex>true</regex>
+                  <new>method void io\.netty\.handler\.codec\.http\.HttpObjectDecoder::clearContentLength\(\).*</new>
+                  <justification>Acceptable incompatibility for required change</justification>
+                </item>
               </differences>
             </revapi.differences>
           </analysisConfiguration>
